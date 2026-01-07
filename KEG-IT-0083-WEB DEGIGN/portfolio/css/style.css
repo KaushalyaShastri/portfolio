@@ -1,0 +1,85 @@
+
+@charset "utf-8";
+/* CSS Document */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        270deg,
+        #000000,
+        #0a1a3f,
+        #0033cc,
+        #000000
+    );
+    background-size: 600% 600%;
+    animation: gradientMove 12s ease infinite;
+    color: #f0f0f0;
+}
+
+/* Animated background */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #6a9cff;
+}
+
+.profile-img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+.card {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.6);
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.6);
+    margin-top: 20px;
+}
